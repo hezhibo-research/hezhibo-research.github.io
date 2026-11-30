@@ -26,8 +26,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an incoming PhD student in Computer Science at the School of Computing, National University of Singapore, starting in January 2027 under the supervision of [Prof. Abhik Roychoudhury](https://abhikrc.com/). My research focuses on **AI for software engineering**. Since September 2026 I have been a research attachment in his group. Before that, I completed my MSc at Imperial College London, where my thesis, supervised by [Prof. Cristian Cadar](https://www.doc.ic.ac.uk/~cristic/), focused on **differential testing**.
+I&rsquo;m an incoming PhD student at the National University of Singapore (January 2027), advised by [Prof. Abhik Roychoudhury](https://abhikrc.com/). I work on **AI for software engineering**, and I have been in his group as a research attachment since September 2026.
 
-My broader interests include differential fuzzing, symbolic execution, software reliability, and LLMs for code and security. Before Imperial, I earned a BSc in Information Management and Information Systems at Xi&rsquo;an Jiaotong-Liverpool University (First Class Honours, departmental top 5%).
+Before NUS, I did my MSc at Imperial College London with [Prof. Cristian Cadar](https://www.doc.ic.ac.uk/~cristic/), working on **differential testing**, and my BSc at Xi&rsquo;an Jiaotong-Liverpool University (First Class Honours).
 
-I&rsquo;m always happy to connect &mdash; feel free to drop me an [email](mailto:zh825@ic.ac.uk).
+I&rsquo;m also interested in fuzzing, symbolic execution, and LLMs for code and security. Feel free to [email](mailto:zh825@ic.ac.uk) me.
