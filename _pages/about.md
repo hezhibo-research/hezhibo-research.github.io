@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I&rsquo;m an incoming PhD student at the National University of Singapore (January 2027), advised by [Prof. Abhik Roychoudhury](https://abhikrc.com/). I work on **AI for software engineering**, and I have been in his group as a research attachment since September 2026.
+I&rsquo;m an incoming PhD student at the National University of Singapore (January 2027), advised by [Prof. Abhik Roychoudhury](https://abhikrc.com/). I work on **AI for software engineering**.
 
 Before NUS, I did my MSc at Imperial College London with [Prof. Cristian Cadar](https://www.doc.ic.ac.uk/~cristic/), working on **differential testing**, and my BSc at Xi&rsquo;an Jiaotong-Liverpool University (First Class Honours).
 
