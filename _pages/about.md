@@ -30,4 +30,4 @@ I&rsquo;m an incoming PhD student at the National University of Singapore (Janua
 
 Before NUS, I did my MSc at Imperial College London with [Prof. Cristian Cadar](https://www.doc.ic.ac.uk/~cristic/), working on **differential testing**, and my BSc at Xi&rsquo;an Jiaotong-Liverpool University (First Class Honours).
 
-I&rsquo;m also interested in fuzzing, symbolic execution, and LLMs for code and security. Feel free to [email](mailto:zh825@ic.ac.uk) me.
+I&rsquo;m also interested in fuzzing, symbolic execution, and LLMs for code and security. Feel free to reach me by [email](mailto:zh825@ic.ac.uk) or [WeChat](/assets/img/wechat-qr.jpg).
